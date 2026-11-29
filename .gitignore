@@ -16,9 +16,6 @@ htmlcov/
 .env.*
 !.env.example
 
-# Local datasets
-/data/
-
 # Trained model checkpoints
 *.pth
 *.pt
