@@ -1,0 +1,42 @@
+[
+  {
+    "image_index": 84,
+    "filename": "image(1).jpg",
+    "actual_class": "meningioma_tumor",
+    "predicted_class": "meningioma_tumor",
+    "correct": true,
+    "target_class": "meningioma_tumor",
+    "prediction_probability": 0.9952120780944824,
+    "target_probability": 0.9952120780944824
+  },
+  {
+    "image_index": 126,
+    "filename": "image(35).jpg",
+    "actual_class": "meningioma_tumor",
+    "predicted_class": "no_tumor",
+    "correct": false,
+    "target_class": "no_tumor",
+    "prediction_probability": 0.6008608937263489,
+    "target_probability": 0.6008608937263489
+  },
+  {
+    "image_index": 106,
+    "filename": "image(16).jpg",
+    "actual_class": "meningioma_tumor",
+    "predicted_class": "no_tumor",
+    "correct": false,
+    "target_class": "no_tumor",
+    "prediction_probability": 0.6969738602638245,
+    "target_probability": 0.6969738602638245
+  },
+  {
+    "image_index": 109,
+    "filename": "image(19).jpg",
+    "actual_class": "meningioma_tumor",
+    "predicted_class": "meningioma_tumor",
+    "correct": true,
+    "target_class": "meningioma_tumor",
+    "prediction_probability": 0.9240058064460754,
+    "target_probability": 0.9240058064460754
+  }
+]

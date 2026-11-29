@@ -1,0 +1,12 @@
+{
+  "stopping_epoch": 17,
+  "best_epoch": 12,
+  "best_validation_loss": 0.15978479556695588,
+  "reason": "early_stopping",
+  "class_weights": [
+    0.7963395118713379,
+    0.9000880122184753,
+    2.59517765045166,
+    0.8013322949409485
+  ]
+}

@@ -1,0 +1,5 @@
+image_index,filename,actual_class,predicted_class,correct,target_class,prediction_probability,target_probability,initial_target_relevance,total_input_relevance,absolute_error,relative_error,near_zero_initial
+84,image(1).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9952120780944824,0.9952120780944824,6.253952503204346,0.8482780847624224,5.405674418441923,0.8643612844312794,False
+126,image(35).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6008608937263489,0.6008608937263489,3.248471260070801,0.5009991780734924,2.7474720819973086,0.8457738616217363,False
+106,image(16).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6969738602638245,0.6969738602638245,4.945266246795654,0.5829141188343909,4.362352127961263,0.8821268482334804,False
+109,image(19).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9240058064460754,0.9240058064460754,5.009143829345703,0.8156928624038294,4.193450966941874,0.837159225170347,False

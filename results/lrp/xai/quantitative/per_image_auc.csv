@@ -1,0 +1,13 @@
+image_index,filename,actual_class,predicted_class,correct,target_class,prediction_probability,target_probability,target_class_index,method,deletion_auc,insertion_auc
+84,image(1).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9952120780944824,0.9952120780944824,1,LRP,0.5449917062839893,0.880370442196853
+84,image(1).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9952120780944824,0.9952120780944824,1,Grad-CAM,0.28036774276013443,0.9186381607126277
+84,image(1).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9952120780944824,0.9952120780944824,1,Random,0.5253804181476804,0.42870780419472315
+126,image(35).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6008608937263489,0.6008608937263489,2,LRP,0.30441764687048867,0.5228637050169522
+126,image(35).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6008608937263489,0.6008608937263489,2,Grad-CAM,0.17079341263603368,0.4962768721104349
+126,image(35).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6008608937263489,0.6008608937263489,2,Random,0.507342379692836,0.5981597866727849
+106,image(16).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6969738602638245,0.6969738602638245,2,LRP,0.4838971554751374,0.3430363044774937
+106,image(16).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6969738602638245,0.6969738602638245,2,Grad-CAM,0.34919577509654814,0.1750261670038908
+106,image(16).jpg,meningioma_tumor,no_tumor,False,no_tumor,0.6969738602638245,0.6969738602638245,2,Random,0.4662867325609291,0.37185217595007747
+109,image(19).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9240058064460754,0.9240058064460754,1,LRP,0.43169085290045317,0.8152389978081704
+109,image(19).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9240058064460754,0.9240058064460754,1,Grad-CAM,0.4501764646225719,0.9412448900273278
+109,image(19).jpg,meningioma_tumor,meningioma_tumor,True,meningioma_tumor,0.9240058064460754,0.9240058064460754,1,Random,0.3888021256706671,0.3244731113735095

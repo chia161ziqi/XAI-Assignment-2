@@ -1,0 +1,49 @@
+{
+  "selection_seed": 2021,
+  "selected_image_indices": [
+    84,
+    126,
+    106,
+    109
+  ],
+  "available_correct": 168,
+  "available_incorrect": 146,
+  "selection": "Seeded selection; includes one correct and one incorrect prediction when available and count >= 2.",
+  "checkpoint": {
+    "path": "C:\\Users\\ziqi1\\OneDrive - Universiti Malaya\\Documents\\WQF7009 EXPLAINABLE ARTIFICIAL INTELLIGENCE (XAI)\\Assignment 2\\xai-series-master\\results\\lrp\\checkpoints\\best_vgg16.pth",
+    "best_epoch": 12
+  },
+  "target_mode": "predicted",
+  "input_size": [
+    255,
+    255
+  ],
+  "grid": [
+    15,
+    15
+  ],
+  "regions_per_step": 15,
+  "baseline_raw_rgb": [
+    0,
+    0,
+    0
+  ],
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "region_ranking": "Descending mean magnitude; LRP = abs(sum RGB signed relevance); Grad-CAM = abs(heatmap).",
+  "ties": "Stable row-major region order",
+  "random_ranking_seed": "2021 + image_index",
+  "curve_x_axis": "Actual fraction of image pixels perturbed/restored",
+  "auc": "Trapezoidal integral of target softmax probability over [0, 1]",
+  "std": "Population standard deviation across selected images (ddof=0)",
+  "conservation_relative_denominator": "max(abs(initial target relevance), 1e-08)",
+  "caveats": "Selected examples are not a population estimate; perturbations can be out of distribution. No checkpoint tuning uses these results."
+}

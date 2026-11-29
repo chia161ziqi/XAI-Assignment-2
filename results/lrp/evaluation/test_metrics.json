@@ -1,0 +1,8 @@
+{
+  "Accuracy": 0.535031847133758,
+  "Balanced Accuracy": 0.5505679246460957,
+  "Macro Precision": 0.6711512576149943,
+  "Macro Recall": 0.5505679246460957,
+  "Macro F1-score": 0.5396067534725391,
+  "Test Loss (unweighted CE)": 2.6090997222122874
+}
